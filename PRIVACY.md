@@ -1,7 +1,7 @@
 # Privacy
 
 This MCP server is operated by Plagiarism Checker X. The
-[Plagiarism Checker X privacy policy](https://plagiarismcheckerx.com/privacy) applies; this page
+[Plagiarism Checker X privacy policy](https://plagiarismcheckerx.com/privacy-policy) applies; this page
 summarises what happens when you use it from an AI assistant.
 
 - **Sign-in.** You sign in with your Plagiarism Checker X account and approve two scopes: `scan`

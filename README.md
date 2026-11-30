@@ -91,7 +91,7 @@ an access token, never your password. Remove the connector in your client to dis
 ## Privacy
 
 Only the text you ask to check is sent to Plagiarism Checker X. See [PRIVACY.md](PRIVACY.md) and the
-[Plagiarism Checker X privacy policy](https://plagiarismcheckerx.com/privacy).
+[Plagiarism Checker X privacy policy](https://plagiarismcheckerx.com/privacy-policy).
 
 ## Support
 
