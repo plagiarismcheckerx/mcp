@@ -8,7 +8,16 @@
     "source": "github"
   },
   "websiteUrl": "https://plagiarismcheckerx.com",
-  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/plagiarismcheckerx/mcp/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
