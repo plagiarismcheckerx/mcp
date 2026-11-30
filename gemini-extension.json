@@ -1,0 +1,9 @@
+{
+  "name": "plagiarism-checker-x",
+  "version": "1.0.0",
+  "mcpServers": {
+    "plagiarism-checker-x": {
+      "httpUrl": "https://api.plagiarismcheckerx.com/mcp"
+    }
+  }
+}

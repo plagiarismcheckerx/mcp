@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.plagiarismcheckerx/mcp",
+  "title": "Plagiarism Checker X",
+  "description": "Check text for plagiarism and AI-generated writing with your Plagiarism Checker X account.",
+  "repository": {
+    "url": "https://github.com/plagiarismcheckerx/mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://plagiarismcheckerx.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.plagiarismcheckerx.com/mcp"
+    }
+  ]
+}
