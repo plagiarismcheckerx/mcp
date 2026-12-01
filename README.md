@@ -69,6 +69,12 @@ or
 code --add-mcp '{"name":"plagiarism-checker-x","type":"http","url":"https://api.plagiarismcheckerx.com/mcp"}'
 ```
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=plagiarism-checker-x&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.plagiarismcheckerx.com%2Fmcp%22%7D)
+
+Kiro opens; confirm, then sign in when asked.
+
 ### Gemini CLI
 
 ```bash
