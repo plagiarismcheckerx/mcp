@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plagiarism-checker-x": {
+      "type": "http",
+      "url": "https://api.plagiarismcheckerx.com/mcp"
+    }
+  }
+}

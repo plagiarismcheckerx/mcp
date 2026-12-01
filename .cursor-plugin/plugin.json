@@ -1,0 +1,16 @@
+{
+  "name": "plagiarism-checker-x",
+  "displayName": "Plagiarism Checker X",
+  "version": "1.0.0",
+  "description": "Check text for plagiarism and AI-generated writing with your Plagiarism Checker X account.",
+  "author": { "name": "Plagiarism Checker X" },
+  "publisher": "Plagiarism Checker X",
+  "homepage": "https://plagiarismcheckerx.com",
+  "repository": "https://github.com/plagiarismcheckerx/mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["plagiarism", "plagiarism checker", "ai detection", "ai detector", "originality", "writing", "mcp"],
+  "category": "integrations",
+  "tags": ["mcp", "plagiarism", "ai-detection", "writing"],
+  "mcpServers": "./mcp.json"
+}
