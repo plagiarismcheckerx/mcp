@@ -55,6 +55,12 @@ Then run `/mcp` in Claude Code and sign in.
 
 ### VS Code
 
+Install the [Plagiarism Checker X MCP Server](https://marketplace.visualstudio.com/items?itemName=plagiarismcheckerx.plagiarism-checker-x-mcp) extension from the VS Code Marketplace (search **Plagiarism Checker X MCP** in the Extensions view). It adds the server to Copilot; open Copilot Chat in **Agent** mode and sign in when asked.
+
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/plagiarismcheckerx.plagiarism-checker-x-mcp?label=VS%20Code%20Marketplace&logo=visualstudiocode&color=0098FF)](https://marketplace.visualstudio.com/items?itemName=plagiarismcheckerx.plagiarism-checker-x-mcp)
+
+Or add the server without the extension:
+
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install-0098FF?logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=plagiarism-checker-x&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.plagiarismcheckerx.com%2Fmcp%22%7D)
 
 or
