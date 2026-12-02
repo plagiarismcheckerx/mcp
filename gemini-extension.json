@@ -1,6 +1,8 @@
 {
   "name": "plagiarism-checker-x",
   "version": "1.0.0",
+  "description": "Check text for plagiarism and AI-generated content with Plagiarism Checker X.",
+  "contextFileName": "GEMINI.md",
   "mcpServers": {
     "plagiarism-checker-x": {
       "httpUrl": "https://api.plagiarismcheckerx.com/mcp"
